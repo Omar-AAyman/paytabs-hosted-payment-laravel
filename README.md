@@ -23,7 +23,7 @@ A lightweight Laravel application demonstrating a seamless **PayTabs Hosted Paym
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/your-username/paytabs-demo.git
+git clone https://github.com/Omar-AAyman/paytabs-support-engineer-task.git
 cd paytabs-demo
 composer install
 cp .env.example .env
